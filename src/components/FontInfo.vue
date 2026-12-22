@@ -68,7 +68,6 @@
 
     .ep-badge {
       --ep-badge-bg-color: transparent;
-      padding-bottom: 0.3rem;
     }
   }
 
